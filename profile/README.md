@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/summythq/anathema">
-    <img src="https://raw.githubusercontent.com/summythq/anathema/main/.github/assets/banner.jpg" alt="Anathema" width="100%">
+    <img src="anathema-banner.png" alt="Anathema" width="100%">
   </a>
 </p>
 
