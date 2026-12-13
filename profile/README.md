@@ -11,16 +11,16 @@
 </p>
 
 <p align="center">
-  <b>apple's intel macOS 27 kernel, booted on a regular PC by our own UEFI loader.</b><br>
-  written in Rust. no OpenCore, no ARM emulation. still early: runs furthest in QEMU.
+  <b>macOS 27.3 on a regular PC, booted by our own UEFI loader.</b><br>
+  written in Rust. no OpenCore. reaches the desktop in QEMU and on a real Dell OptiPlex; still early.
 </p>
 
 ```text
 UEFI firmware
   └─ anathema-xboot        our loader: memory map, device tree, boot-args, patches
-      └─ xnu-13432.41.4    RELEASE_X86_64, build 26B131
-          └─ kext collection   AHCI · NVMe · USB · APFS
-              └─ launchd → dyld → recovery
+      └─ xnu, macOS 27.3   Apple's x86_64 kernel
+          └─ kext collection   AHCI · NVMe · USB · APFS · our own drivers
+              └─ launchd → WindowServer → login window → desktop
 ```
 
 <p align="center">
